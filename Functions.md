@@ -1,6 +1,5 @@
 ## gm.utility.proximityMessage(radi, sender, message, opt_color)
 
-``````
 
 ## gm.utility.adminMessage(message, opt_color)
 
