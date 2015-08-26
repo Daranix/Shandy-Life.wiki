@@ -1,4 +1,4 @@
-**PlayerInfo**
+#### PlayerInfo
 
 PlayerInfo is a array associated using the name of the player, PlayerInfo stored in the game information that exists in the database to be used easily.
 
@@ -28,7 +28,7 @@ Then you can change settings easily like this:
 ```javascript
  PlayerInfo[player.name].adminlvl = 4;
 ```
-**pLogged**
+#### pLogged
 
 Changes depending if player is logged in or not
 
@@ -37,26 +37,26 @@ Changes depending if player is logged in or not
  pLogged[player.name] = false;
 ```
 
-**pInCall**
+#### pInCall
  Used for phone system to check if the player is in a call/is calling someone
 
-**pInCallNumber**
+#### pInCallNumber
  Used for phone system to storage what number is calling/number is talking the player
 
-**ConfirmReg**
+#### ConfirmReg
  Used in /register command to check if need to confirm the register password
 
-**ConfirmPwd**
+#### ConfirmPwd
  Used in /register command to check which password to be confirmed
 
-**Registered**
+#### Registered
 
  Used for checking if the player is registered or not
 
-**FactionName**
+#### FactionName
  
  Associate faction ID to a Name
 
-**LicenseName**
+#### LicenseName
 
  Associate license id to a name
