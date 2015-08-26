@@ -7,7 +7,7 @@
 - [gm.utility.factionMessage(faction, message, opt_color)](https://github.com/Daranix/Shandy-Life/wiki/Functions)
 - [gm.utility.PlayerToPoint(radi, player, x, y, z)](https://github.com/Daranix/Shandy-Life/wiki/Functions)
 - [gm.utility.print(message)](https://github.com/Daranix/Shandy-Life/wiki/Functions)
-- [gm.utility.isInArray(value, array)](https://github.com/Daranix/Shandy-Life/wiki/Functions)
+- [gm.utility.isInArray(value, array)](https://github.com/Daranix/Shandy-Life/wiki/Functions#gm.utility.isInArray(value, array))
 - [gm.utility.GetPlayerMoney(player, money)](https://github.com/Daranix/Shandy-Life/wiki/Functions)
 - [gm.utility.SetPlayerMoney(player, money)](https://github.com/Daranix/Shandy-Life/wiki/Functions)
 - [gm.utility.GivePlayerMoney(player, money)](https://github.com/Daranix/Shandy-Life/wiki/Functions)
