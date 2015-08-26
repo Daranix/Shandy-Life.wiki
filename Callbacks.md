@@ -1,8 +1,8 @@
-**gm.events.onPlayerLogin(player)**
+#### gm.events.onPlayerLogin(player)
 
 Event called when a player login's
 
-**gm.events.onPlayerUpdate(player, callback, showInfo)**
+#### gm.events.onPlayerUpdate(player, callback, showInfo)
 
 Event called when info of a player is updated
 
@@ -31,7 +31,7 @@ commands.set("getAdmin", (player, args) => {
 
 ```
 
-**gm.events.updateAllPlayers()**
+#### gm.events.updateAllPlayers()
 
 Called when the server updates the info of all players
 
