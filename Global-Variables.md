@@ -52,5 +52,9 @@ Changes depending if player is logged in or not
 **RegisterPwd**
 
 **FactionName**
+ 
+ Associate faction ID to a Name
 
 **LicenseName**
+
+ Associate license id to a name
