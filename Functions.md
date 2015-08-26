@@ -15,7 +15,7 @@ commands.set("say", (player,args) {
 
 Send a message to all connected administrators
 
-`
+```javascript
 
 commands.set("a", (player, args) {
  let text = args.join(" ");
@@ -23,13 +23,13 @@ commands.set("a", (player, args) {
  gm.utility.adminMessage(text, new RGB(255,255,255));
 });
 
-`
+```
 
 **gm.utility.factionMessage(faction, message, opt_color)**
 
 Send a message to all players connected with faction id = (faction)
 
-`
+```javascript
 
 commands.set("f", (player, args) {
  let text = args.join(" ");
@@ -37,13 +37,13 @@ commands.set("f", (player, args) {
  gm.utility.factionMessage(1, text, new RGB(255,255,255));
 });
 
-`
+```
 
 **gm.utility.PlayerToPoint(radi, player, x, y, z)**
 
 Checks if a player is in range of a point
 
-`
+```javascript
 commands.set("inrange", (player) {
 
  if(gm.utility.PlayerToPoint(10.0, player, 3360.19, -4849.67, 111.8)) {
@@ -53,7 +53,7 @@ commands.set("inrange", (player) {
  }
 
 });
-`
+```
 
 **gm.utility.print(message)**
 
@@ -63,7 +63,7 @@ Send a message to console (console.log) with ( date-month-year || hour:minute:se
 
 Check if a value is in array
 
-`
+```javascript
 
 commands.set("checkarray", (player) {
  let datArray = [0, 7, 8];
@@ -75,7 +75,7 @@ commands.set("checkarray", (player) {
  }
 });
 
-`
+```
 
 
 
