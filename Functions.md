@@ -1,4 +1,4 @@
-**gm.utility.proximityMessage(radi, sender, message, opt_color)**
+### gm.utility.proximityMessage(radi, sender, message, opt_color)
 
 Sends a message to all players around another player (sender)
 
@@ -71,7 +71,7 @@ Send a message to console (console.log) with ( date-month-year || hour:minute:se
 
 ***
 
-**gm.utility.isInArray(value, array)**
+### gm.utility.isInArray(value, array)
 
 Check if a value is in array
 
