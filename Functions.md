@@ -71,7 +71,7 @@ Send a message to console (console.log) with ( date-month-year || hour:minute:se
 
 ***
 
-### gm.utility.isInArray(value, array)
+#### gm.utility.isInArray(value, array)
 
 Check if a value is in array
 
