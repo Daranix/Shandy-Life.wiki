@@ -1,6 +1,6 @@
 # Welcome to the Shandy-Life wiki!
 
-## Functions
+## [Functions](#callbacks)
 
 - gm.utility.proximityMessage(radi, sender, message, opt_color)
 - gm.utility.adminMessage(message, opt_color)
