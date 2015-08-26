@@ -29,6 +29,8 @@ commands.set("a", (player, args) {
 
 ```
 
+***
+
 **gm.utility.factionMessage(faction, message, opt_color)**
 
 Send a message to all players connected with faction id = (faction)
@@ -42,6 +44,8 @@ commands.set("f", (player, args) {
 });
 
 ```
+
+***
 
 **gm.utility.PlayerToPoint(radi, player, x, y, z)**
 
@@ -59,9 +63,13 @@ commands.set("inrange", (player) {
 });
 ```
 
+***
+
 **gm.utility.print(message)**
 
 Send a message to console (console.log) with ( date-month-year || hour:minute:seconds )
+
+***
 
 **gm.utility.isInArray(value, array)**
 
@@ -81,6 +89,7 @@ commands.set("checkarray", (player) {
 
 ```
 
+***
 
 
 **gm.utility.GetPlayerMoney(player, money)**
