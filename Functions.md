@@ -2,11 +2,11 @@
 
 Sends a message to all players around another player (sender)
 
-`commands.set("say", (player,args) {
- let text = args.join(" ");
+`commands.set("say", (player,args) {`
+ `let text = args.join(" ");`
 
- gm.utility.proximityMessage(50.0, player, text, new RGB(255,255,255));
-});`
+ `gm.utility.proximityMessage(50.0, player, text, new RGB(255,255,255));`
+`});`
 
 **gm.utility.adminMessage(message, opt_color)**
 
@@ -60,19 +60,15 @@ Send a message to console (console.log) with ( date-month-year || hour:minute:se
 
 Check if a value is in array
 
-`
+`commands.set("checkarray", (player) {`
+ `let datArray = [0, 7, 8];`
 
-commands.set("checkarray", (player) {
- let datArray = [0, 7, 8];
-
- if(gm.utility.isInArray(7, datArray)) {
-  player.SendChatMessage("Yes it's"); // TRUE
- } else {
-  player.SendChatMessage("Nope"); // FALSE
- }
-});
-
-`
+ `if(gm.utility.isInArray(7, datArray)) {`
+  `player.SendChatMessage("Yes it's"); // TRUE`
+ `} else {`
+  `player.SendChatMessage("Nope"); // FALSE`
+ `}`
+`});`
 
 
 
