@@ -15,7 +15,7 @@ commands.set("say", (player,args) {
 ***
 
 
-**gm.utility.adminMessage(message, opt_color)**
+#### gm.utility.adminMessage(message, opt_color)
 
 Send a message to all connected administrators
 
@@ -31,7 +31,7 @@ commands.set("a", (player, args) {
 
 ***
 
-**gm.utility.factionMessage(faction, message, opt_color)**
+#### gm.utility.factionMessage(faction, message, opt_color)
 
 Send a message to all players connected with faction id = (faction)
 
@@ -47,7 +47,7 @@ commands.set("f", (player, args) {
 
 ***
 
-**gm.utility.PlayerToPoint(radi, player, x, y, z)**
+#### gm.utility.PlayerToPoint(radi, player, x, y, z)
 
 Checks if a player is in range of a point
 
@@ -65,7 +65,7 @@ commands.set("inrange", (player) {
 
 ***
 
-**gm.utility.print(message)**
+#### gm.utility.print(message)
 
 Send a message to console (console.log) with ( date-month-year || hour:minute:seconds )
 
@@ -92,10 +92,10 @@ commands.set("checkarray", (player) {
 ***
 
 
-**gm.utility.GetPlayerMoney(player, money)**
+#### gm.utility.GetPlayerMoney(player, money)
 
 
-**gm.utility.SetPlayerMoney(player, money)**
+#### gm.utility.SetPlayerMoney(player, money)
 
 
-**gm.utility.GivePlayerMoney(player, money)**
+#### gm.utility.GivePlayerMoney(player, money)
