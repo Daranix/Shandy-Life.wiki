@@ -52,6 +52,7 @@ Changes depending if player is logged in or not
 **Registered**
 
  Used for checking if the player is registered or not
+
 **FactionName**
  
  Associate faction ID to a Name
