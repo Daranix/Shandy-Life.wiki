@@ -1,5 +1,7 @@
 **gm.events.onPlayerLogin(player)**
 
+Event called when a player login's
+
 **gm.events.onPlayerUpdate(player, callback, showInfo)**
 
 Event called when info of a player is updated
