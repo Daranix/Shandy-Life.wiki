@@ -49,8 +49,9 @@ Changes depending if player is logged in or not
 **ConfirmPwd**
  Used in /register command to check which password to be confirmed
 
-**RegisterPwd**
+**Registered**
 
+ Used for checking if the player is registered or not
 **FactionName**
  
  Associate faction ID to a Name
