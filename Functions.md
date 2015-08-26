@@ -11,6 +11,10 @@ commands.set("say", (player,args) {
 
 ```
 
+
+***
+
+
 **gm.utility.adminMessage(message, opt_color)**
 
 Send a message to all connected administrators
