@@ -2,15 +2,14 @@
 
 Sends a message to all players around another player (sender)
 
-`
+```javascript
 
 commands.set("say", (player,args) {
  let text = args.join(" ");
-
  gm.utility.proximityMessage(50.0, player, text, new RGB(255,255,255));
 });
 
-`
+```
 
 **gm.utility.adminMessage(message, opt_color)**
 
