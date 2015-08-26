@@ -2,7 +2,7 @@
 
 ## [Functions](https://github.com/Daranix/Shandy-Life/wiki/Functions)
 
-- [gm.utility.proximityMessage(radi, sender, message, opt_color)](https://github.com/Daranix/Shandy-Life/wiki/Functions)
+- [gm.utility.proximityMessage(radi, sender, message, opt_color)](https://github.com/Daranix/Shandy-Life/wiki/Functions#gm.utility.proximityMessage(radi, sender, message, opt_color))
 - [gm.utility.adminMessage(message, opt_color)](https://github.com/Daranix/Shandy-Life/wiki/Functions)
 - [gm.utility.factionMessage(faction, message, opt_color)](https://github.com/Daranix/Shandy-Life/wiki/Functions)
 - [gm.utility.PlayerToPoint(radi, player, x, y, z)](https://github.com/Daranix/Shandy-Life/wiki/Functions)
