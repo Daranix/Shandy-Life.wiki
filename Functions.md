@@ -1,4 +1,4 @@
-### gm.utility.proximityMessage(radi, sender, message, opt_color)
+#### gm.utility.proximityMessage(radi, sender, message, opt_color)
 
 Sends a message to all players around another player (sender)
 
