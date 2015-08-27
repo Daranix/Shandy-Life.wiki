@@ -29,3 +29,9 @@
 - [RegisterPwd](https://github.com/Daranix/Shandy-Life/wiki/Global-Variables#registered)
 - [FactionName](https://github.com/Daranix/Shandy-Life/wiki/Global-Variables#factionname)
 - [LicenseName](https://github.com/Daranix/Shandy-Life/wiki/Global-Variables#licensename)
+
+## Other information
+
+- [Adding new properties to PlayerInfo](NOLINK)
+>-[factions]
+>-[Licenses]
