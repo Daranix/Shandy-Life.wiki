@@ -33,5 +33,3 @@
 ## Other information
 
 - [Adding new properties to PlayerInfo](NOLINK)
---[factions]
---[Licenses]
