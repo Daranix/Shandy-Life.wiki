@@ -1,0 +1,1 @@
+#### Adding new properties to PlayerInfo
