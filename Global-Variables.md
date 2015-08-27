@@ -28,6 +28,8 @@ Then you can change settings easily like this:
 ```javascript
  PlayerInfo[player.name].adminlvl = 4;
 ```
+
+More information about how to add more PlayerInfo properties here: [Adding properties to PlayerInfo](NoLink)
 #### pLogged
 
 Changes depending if player is logged in or not
