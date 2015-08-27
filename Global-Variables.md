@@ -7,7 +7,7 @@ You must be assigned default values ​​in the onPlayerCreated function , othe
 _Here's a example:_
 
 ```javascript
-    PlayerInfo[player.name] = {
+PlayerInfo[player.name] = {
     id: 0,
     adminlvl: 0,
     faction: 0,
