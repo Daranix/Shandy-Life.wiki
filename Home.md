@@ -32,4 +32,4 @@
 
 ## Other information
 
-- [Adding new properties to PlayerInfo](NOLINK)
+- [Adding new properties to PlayerInfo](https://github.com/Daranix/Shandy-Life/wiki/Other-information#adding-new-properties-to-playerinfo)
