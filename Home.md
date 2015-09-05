@@ -33,3 +33,7 @@
 ## Other information
 
 - [Adding new properties to PlayerInfo](https://github.com/Daranix/Shandy-Life/wiki/Other-information#adding-new-properties-to-playerinfo)
+
+## List of functions/callbacks/variables and other information order by version
+
+
