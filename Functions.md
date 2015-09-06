@@ -238,5 +238,64 @@ Utility.LoadShops = () => {
 
 ```
 
+***
+
+### Items functions
+
+#### gm.utility.Item.findByName(target, name)
+
+Finds a item on gm.items `inventory.js` array by name
+
+#### gm.utility.Item.give(player)
+
+Give a item to a player checking if the player gots space in his inventory.
 
 
+Example
+
+``` javascript
+
+commands.set("additem", (player, args) => {
+
+  let item = args[0];
+  let quantity = parseInt(parseInt(args[1]));
+
+  if(isNaN(quantity)) return player.SendChatMessage("Quantity must be a number");
+
+  /*PlayerInventory[player.name].objects.push(item);
+  PlayerInventory[player.name].objectsQuantity.push(quantity);
+  */
+
+  let objitem = new gm.utility.Item(item, quantity);
+
+  objitem.give(player);
+
+  player.SendChatMessage("Added Item: " + item + " quantity: " + quantity);
+
+});
+
+```
+
+***
+
+#### gm.utility.Item.remove(player)
+
+Remove a item from player inventory
+
+``` javascript
+
+commands.set("removeitem", (player, args) => {
+
+  let item = args[0];
+  let quantity = parseInt(parseInt(args[1]));
+
+  if(isNaN(quantity)) return player.SendChatMessage("Quantity must be a number");
+
+  let objitem = new gm.utility.Item(item, quantity);
+  objitem.remove(player);
+
+  player.SendChatMessage("Removed Item: " + item + " quantity: " + quantity);
+
+});
+
+```
