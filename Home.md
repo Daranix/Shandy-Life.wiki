@@ -11,6 +11,28 @@
 - [gm.utility.GetPlayerMoney(player, money)](https://github.com/Daranix/Shandy-Life/wiki/Functions#gmutilitygetplayermoneyplayer-money)
 - [gm.utility.SetPlayerMoney(player, money)](https://github.com/Daranix/Shandy-Life/wiki/Functions#gmutilitysetplayermoneyplayer-money)
 - [gm.utility.GivePlayerMoney(player, money)](https://github.com/Daranix/Shandy-Life/wiki/Functions#gmutilitygiveplayermoneyplayer-money)
+-[gm.utility.groupMessage(gid, message, opt_color)(https://github.com/Daranix/Shandy-Life/wiki/Functions#gmutilitygroupmessagegid-message-opt_color)
+
+### [Group functions](https://github.com/Daranix/Shandy-Life/wiki/Functions#group-functions)
+
+- [gm.utility.Group.create(player)](https://github.com/Daranix/Shandy-Life/wiki/Functions#gmutilitygroupcreate)
+- [gm.utility.Group.Update(indexGroup)](https://github.com/Daranix/Shandy-Life/wiki/Functions#gmutilitygroupupdateindexgroup)
+- [gm.utility.Group.addmember(player, gid)](https://github.com/Daranix/Shandy-Life/wiki/Functions#gmutilitygroupaddmemberplayer-gid)
+- [gm.utility.Group.removemember(player)](https://github.com/Daranix/Shandy-Life/wiki/Functions#gmutilitygroupremovememberplayer)
+- [gm.utility.Group.findById(id)](https://github.com/Daranix/Shandy-Life/wiki/Functions#gmutilitygroupfindbyidid)
+- [gm.utility.Group.LoadGroups(dbconnection)](https://github.com/Daranix/Shandy-Life/wiki/Functions#gmutilityloadgroupsdbconnection)
+
+### [Item functions](https://github.com/Daranix/Shandy-Life/wiki/Functions#items-functions)
+
+- [gm.utility.Item.findByName(target, name)](https://github.com/Daranix/Shandy-Life/wiki/Functions#gmutilityitemfindbynametarget-name)
+- [gm.utility.Item.give(player)](https://github.com/Daranix/Shandy-Life/wiki/Functions#gmutilityitemgiveplayer)
+- [gm.utility.Item.remove(player)](https://github.com/Daranix/Shandy-Life/wiki/Functions#gmutilityitemremoveplayer)
+
+### [Shop functions](https://github.com/Daranix/Shandy-Life/wiki/Functions#shop-functions)
+
+- [gm.utility.Shop.create()](https://github.com/Daranix/Shandy-Life/wiki/Functions#gmutilityshopcreate)
+- [gm.utility.Shop.buy(player, item, quantity)](https://github.com/Daranix/Shandy-Life/wiki/Functions#gmutilityshopbuyplayer-item-quantity)
+- [gm.utility.LoadShops()](https://github.com/Daranix/Shandy-Life/wiki/Functions#gmutilityloadshops)
 
 ## [Callbacks](https://github.com/Daranix/Shandy-Life/wiki/Callbacks)
 
@@ -35,5 +57,4 @@
 - [Adding new properties to PlayerInfo](https://github.com/Daranix/Shandy-Life/wiki/Other-information#adding-new-properties-to-playerinfo)
 
 ## List of functions/callbacks/variables and other information order by version
-
 
