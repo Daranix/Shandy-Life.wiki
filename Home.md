@@ -11,7 +11,7 @@
 - [gm.utility.GetPlayerMoney(player, money)](https://github.com/Daranix/Shandy-Life/wiki/Functions#gmutilitygetplayermoneyplayer-money)
 - [gm.utility.SetPlayerMoney(player, money)](https://github.com/Daranix/Shandy-Life/wiki/Functions#gmutilitysetplayermoneyplayer-money)
 - [gm.utility.GivePlayerMoney(player, money)](https://github.com/Daranix/Shandy-Life/wiki/Functions#gmutilitygiveplayermoneyplayer-money)
-- [gm.utility.groupMessage(gid, message, opt_color)(https://github.com/Daranix/Shandy-Life/wiki/Functions#gmutilitygroupmessagegid-message-opt_color)
+- [gm.utility.groupMessage(gid, message, opt_color)](https://github.com/Daranix/Shandy-Life/wiki/Functions#gmutilitygroupmessagegid-message-opt_color)
 
 ### [Group functions](https://github.com/Daranix/Shandy-Life/wiki/Functions#group-functions)
 
