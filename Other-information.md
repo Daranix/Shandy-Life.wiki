@@ -51,3 +51,24 @@ PlayerInfo[player.name].someProperty = 1;
 
 ```
 
+#### Creating shops
+
+To create a new shop just go to gm.utility.LoadShops and add a new item with the following information:
+
+``` javascript 
+
+Utility.LoadShops = () => {
+	
+	console.log("Loading shops...");
+	let shop, position, items; // THIS MUST BE DEFINED
+
+	// 1 - My new shop
+	items = ["apple", "orange", "kebab", "cocacola", "bannana", "rat", "lemon juice"]; // Items on the shop MUST BE IN inventory.js and must be a ARRAY
+	position = new Vector3f(3360.19, -4849.67, 111.8); // Position of the SHOP
+	shop = new Utility.Shop(position, items); // Put the info here
+	shop.create(); // Create the shop
+
+        console.log("Loaded " + g_shops + " shop(s)");
+}
+
+```
