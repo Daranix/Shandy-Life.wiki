@@ -40,7 +40,21 @@ Send a message to all players connected with faction id = (faction)
 commands.set("f", (player, args) {
  let text = args.join(" ");
 
- gm.utility.factionMessage(1, text, new RGB(255,255,255));
+ gm.utility.factionMessage(PlayerInfo[player.name].faction, text, new RGB(255,255,255));
+});
+
+```
+
+***
+
+#### gm.utility.groupMessage(gid, message, opt_color)
+
+``` javascript
+
+commands.set("g", (player, args) {
+ let text = args.join(" ");
+
+ gm.utility.groupMessage(PlayerInfo[player.name].groupid, text, new RGB(255,255,255));
 });
 
 ```
@@ -99,3 +113,130 @@ commands.set("checkarray", (player) {
 
 
 #### gm.utility.GivePlayerMoney(player, money)
+
+
+***
+
+### Group functions
+#### gm.utility.Group.Update(indexGroup)
+
+Update members, and members ranks information to the database.
+
+#### gm.utility.Group.addmember(player, gid)
+
+NOTE: gid is index of the group in array.
+
+#### gm.utility.Group.removemember(player)
+
+remove (kick) a player from his group
+
+If player removed is the leader, new leader is the guy in index 0 of GroupInfo array `(GroupInfo[indexGroup].members[0])`
+
+#### gm.utility.Group.findById(id)
+
+find a group index in array `GroupInfo` using the id on the database.
+
+### gm.utility.Group.create
+
+Creates a group and put it in a player.
+
+example:
+
+``` javascript
+
+commands.set("groupcreate", (player, args) => {
+      let gname = args[0];
+
+      if(typeof gname === 'undefined') {
+        return player.SendChatMessage("/groupcreate [group name]");
+      }
+
+      if(PlayerInfo[player.name].groupid >= 1) return player.SendChatMessage("You was already in a group");
+
+      let group = new gm.utility.Group(gname);
+      group.create(player);
+
+});
+
+```
+
+#### gm.utility.LoadGroups(dbconnection)
+
+Used to load all groups saved in the database at the start of the server
+
+### Shop functions
+
+#### gm.utility.Shop.Create
+
+Used to create a shop.
+
+You can se a example on `[gm.utility.LoadShops()](NOLINK)`
+
+#### gm.utility.Shop.buy(player, item, quantity)
+
+Used to give a item of the shop where is the player.
+
+the buy function checks in what shop was the player, if the item was in the shop (checks by number in the shop and by name)
+
+``` javascript
+
+commands.set("shop", (player, args) => {
+
+  let product = args[0]; // Get the product
+  let quantity = parseInt(args[1]) || 1; // Put as default 1 if no quantitiy especified
+
+  for(let i = 0; i < g_shops; i++) { // Check all shops
+
+    let sphere = new gm.utility.sphere(ShopInfo[i].position.x, ShopInfo[i].position.y, ShopInfo[i].position.z);
+    if(sphere.inRangeOfPoint(player.position)) { // To check if the player was in a shop.
+      if(product == null) { // If just write /shop see all items in the shop.
+        player.SendChatMessage("Shop items:");
+        for(let c = 0; c < ShopInfo[i].items.length; c++) {
+          player.SendChatMessage(c + ": " + ShopInfo[i].items[c])
+        }
+        break;
+      } else {
+        if(isNaN(quantity) || quantity <= 0) return player.SendChatMessage("invalid quantity");
+        gm.utility.Shop.buy(player, product, quantity); // Buy the item if the item was in the shop
+      }
+      return true;
+      break;
+    }
+    return player.SendChatMessage("No shop here");
+  }
+});
+
+```
+
+#### gm.utility.LoadShops()
+
+Used to load all shops at the start of the server
+
+Example:
+
+``` javascript
+
+Utility.LoadShops = () => {
+	
+	console.log("Loading shops...");
+	let shop, position, items;
+
+	// 1 - 
+	items = ["apple", "orange", "kebab", "cocacola", "bannana", "rat", "lemon juice"];
+	position = new Vector3f(3360.19, -4849.67, 111.8);
+	shop = new Utility.Shop(position, items)
+	shop.create();
+
+	// 2 - 
+	items = ["shears", "wives", "explosive charge", "flanges keys"];
+	position = new Vector3f(-90.0, -2365.8, 14.3);
+	shop = new Utility.Shop(position, items)
+	shop.create();
+
+	console.log("Loaded " + g_shops + " shop(s)");
+}
+
+```
+
+
+
