@@ -60,7 +60,7 @@
 
 - [Adding new properties to PlayerInfo](https://github.com/Daranix/Shandy-Life/wiki/Other-information#adding-new-properties-to-playerinfo)
 - [Creating shops](https://github.com/Daranix/Shandy-Life/wiki/Other-information#creating-shops)
-- [Explanations regarding the group system]()
+- [Explanations regarding the group system](https://github.com/Daranix/Shandy-Life/wiki/Other-information#explanations-regarding-group-system)
 
 ## List of functions/callbacks/variables and other information order by version
 
