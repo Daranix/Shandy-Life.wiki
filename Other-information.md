@@ -72,3 +72,17 @@ Utility.LoadShops = () => {
 }
 
 ```
+
+#### Explanations regarding group system.
+
+####### What is the logic of group system?
+
+Well in the group system there are 2 types of identifiers one is the ID of the group in the database and will call another index that is the number that identifies the group in the array.
+
+These two values do not have to be the same, since for example imagine we have 10 groups and the number 5 is deleted in the database between 4 and 6 will be a vacuum group and load all the groups on the server if we wished the group ID and the index of the array should we charge 10 groups exist but only 9 groups
+
+This probocaria that long-term operations to add new members or simply load all the groups on the server lastest more than they should because there would be gaps in the array unused.
+
+PlayerInfo[player.name].groupid contains the ID of the group in the database.
+
+You can get the index of the array of the group where is the player using the function `gm.rpsys.findById(PlayerInfo[player.name].groupid);`
