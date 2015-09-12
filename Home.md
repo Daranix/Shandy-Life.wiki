@@ -15,24 +15,25 @@
 
 ### [Group functions](https://github.com/Daranix/Shandy-Life/wiki/Functions#group-functions)
 
-- [gm.utility.Group.create(player)](https://github.com/Daranix/Shandy-Life/wiki/Functions#gmutilitygroupcreate)
-- [gm.utility.Group.Update(indexGroup)](https://github.com/Daranix/Shandy-Life/wiki/Functions#gmutilitygroupupdateindexgroup)
-- [gm.utility.Group.addmember(player, gid)](https://github.com/Daranix/Shandy-Life/wiki/Functions#gmutilitygroupaddmemberplayer-gid)
-- [gm.utility.Group.removemember(player)](https://github.com/Daranix/Shandy-Life/wiki/Functions#gmutilitygroupremovememberplayer)
-- [gm.utility.Group.findById(id)](https://github.com/Daranix/Shandy-Life/wiki/Functions#gmutilitygroupfindbyidid)
-- [gm.utility.Group.LoadGroups(dbconnection)](https://github.com/Daranix/Shandy-Life/wiki/Functions#gmutilityloadgroupsdbconnection)
+- [gm.rpsys.Group.create(player)](https://github.com/Daranix/Shandy-Life/wiki/Functions#gmutilitygroupcreate)
+- [gm.rpsys.Group.Update(indexGroup)](https://github.com/Daranix/Shandy-Life/wiki/Functions#gmutilitygroupupdateindexgroup)
+- [gm.rpsys.Group.addmember(player, gid)](https://github.com/Daranix/Shandy-Life/wiki/Functions#gmutilitygroupaddmemberplayer-gid)
+- [gm.rpsys.Group.removemember(player)](https://github.com/Daranix/Shandy-Life/wiki/Functions#gmutilitygroupremovememberplayer)
+- [gm.rpsys.Group.findById(id)](https://github.com/Daranix/Shandy-Life/wiki/Functions#gmutilitygroupfindbyidid)
+- [gm.rpsys.Group.LoadGroups(dbconnection)](https://github.com/Daranix/Shandy-Life/wiki/Functions#gmutilityloadgroupsdbconnection)
 
 ### [Item functions](https://github.com/Daranix/Shandy-Life/wiki/Functions#items-functions)
 
-- [gm.utility.Item.findByName(target, name)](https://github.com/Daranix/Shandy-Life/wiki/Functions#gmutilityitemfindbynametarget-name)
-- [gm.utility.Item.give(player)](https://github.com/Daranix/Shandy-Life/wiki/Functions#gmutilityitemgiveplayer)
-- [gm.utility.Item.remove(player)](https://github.com/Daranix/Shandy-Life/wiki/Functions#gmutilityitemremoveplayer)
+- [gm.rpsys.Item.findByName(target, name)](https://github.com/Daranix/Shandy-Life/wiki/Functions#gmutilityitemfindbynametarget-name)
+- [gm.rpsys.Item.give(player)](https://github.com/Daranix/Shandy-Life/wiki/Functions#gmutilityitemgiveplayer)
+- [gm.rpsys.Item.remove(player)](https://github.com/Daranix/Shandy-Life/wiki/Functions#gmutilityitemremoveplayer)
 
 ### [Shop functions](https://github.com/Daranix/Shandy-Life/wiki/Functions#shop-functions)
 
-- [gm.utility.Shop.create()](https://github.com/Daranix/Shandy-Life/wiki/Functions#gmutilityshopcreate)
-- [gm.utility.Shop.buy(player, item, quantity)](https://github.com/Daranix/Shandy-Life/wiki/Functions#gmutilityshopbuyplayer-item-quantity)
-- [gm.utility.LoadShops()](https://github.com/Daranix/Shandy-Life/wiki/Functions#gmutilityloadshops)
+- [gm.rpsys.Shop.create()](https://github.com/Daranix/Shandy-Life/wiki/Functions#gmutilityshopcreate)
+- [gm.rpsys.Shop.buy(player, item, quantity)](https://github.com/Daranix/Shandy-Life/wiki/Functions#gmutilityshopbuyplayer-item-quantity)
+- [gm.rpsys.Shop.sell(player, item, quantity)]()
+- [gm.rpsys.LoadShops()](https://github.com/Daranix/Shandy-Life/wiki/Functions#gmutilityloadshops)
 
 ## [Callbacks](https://github.com/Daranix/Shandy-Life/wiki/Callbacks)
 
@@ -51,26 +52,30 @@
 - [RegisterPwd](https://github.com/Daranix/Shandy-Life/wiki/Global-Variables#registered)
 - [FactionName](https://github.com/Daranix/Shandy-Life/wiki/Global-Variables#factionname)
 - [LicenseName](https://github.com/Daranix/Shandy-Life/wiki/Global-Variables#licensename)
+- [ShopInfo]()
+- [GroupInfo]()
+- [FarmPoint]()
 
 ## Other information
 
 - [Adding new properties to PlayerInfo](https://github.com/Daranix/Shandy-Life/wiki/Other-information#adding-new-properties-to-playerinfo)
 - [Creating shops](https://github.com/Daranix/Shandy-Life/wiki/Other-information#creating-shops)
+- [Explanations regarding the group system]()
 
 ## List of functions/callbacks/variables and other information order by version
 
 #### 0.5
 
-- [gm.utility.Group.create(player)](https://github.com/Daranix/Shandy-Life/wiki/Functions#gmutilitygroupcreate)
-- [gm.utility.Group.Update(indexGroup)](https://github.com/Daranix/Shandy-Life/wiki/Functions#gmutilitygroupupdateindexgroup)
-- [gm.utility.Group.addmember(player, gid)](https://github.com/Daranix/Shandy-Life/wiki/Functions#gmutilitygroupaddmemberplayer-gid)
-- [gm.utility.Group.removemember(player)](https://github.com/Daranix/Shandy-Life/wiki/Functions#gmutilitygroupremovememberplayer)
-- [gm.utility.Group.findById(id)](https://github.com/Daranix/Shandy-Life/wiki/Functions#gmutilitygroupfindbyidid)
-- [gm.utility.Group.LoadGroups(dbconnection)](https://github.com/Daranix/Shandy-Life/wiki/Functions#gmutilityloadgroupsdbconnection)
-- [gm.utility.groupMessage(gid, message, opt_color)](https://github.com/Daranix/Shandy-Life/wiki/Functions#gmutilitygroupmessagegid-message-opt_color)
-- [gm.utility.Shop.create()](https://github.com/Daranix/Shandy-Life/wiki/Functions#gmutilityshopcreate)
-- [gm.utility.Shop.buy(player, item, quantity)](https://github.com/Daranix/Shandy-Life/wiki/Functions#gmutilityshopbuyplayer-item-quantity)
-- [gm.utility.LoadShops()](https://github.com/Daranix/Shandy-Life/wiki/Functions#gmutilityloadshops)
-- [gm.utility.Item.findByName(target, name)](https://github.com/Daranix/Shandy-Life/wiki/Functions#gmutilityitemfindbynametarget-name)
-- [gm.utility.Item.give(player)](https://github.com/Daranix/Shandy-Life/wiki/Functions#gmutilityitemgiveplayer)
-- [gm.utility.Item.remove(player)](https://github.com/Daranix/Shandy-Life/wiki/Functions#gmutilityitemremoveplayer)
+- [gm.rpsys.Group.create(player)](https://github.com/Daranix/Shandy-Life/wiki/Functions#gmutilitygroupcreate)
+- [gm.rpsys.Group.Update(indexGroup)](https://github.com/Daranix/Shandy-Life/wiki/Functions#gmutilitygroupupdateindexgroup)
+- [gm.rpsys.Group.addmember(player, gid)](https://github.com/Daranix/Shandy-Life/wiki/Functions#gmutilitygroupaddmemberplayer-gid)
+- [gm.rpsys.Group.removemember(player)](https://github.com/Daranix/Shandy-Life/wiki/Functions#gmutilitygroupremovememberplayer)
+- [gm.rpsys.Group.findById(id)](https://github.com/Daranix/Shandy-Life/wiki/Functions#gmutilitygroupfindbyidid)
+- [gm.rpsys.Group.LoadGroups(dbconnection)](https://github.com/Daranix/Shandy-Life/wiki/Functions#gmutilityloadgroupsdbconnection)
+- [gm.rpsys.groupMessage(gid, message, opt_color)](https://github.com/Daranix/Shandy-Life/wiki/Functions#gmutilitygroupmessagegid-message-opt_color)
+- [gm.rpsys.Shop.create()](https://github.com/Daranix/Shandy-Life/wiki/Functions#gmutilityshopcreate)
+- [gm.rpsys.Shop.buy(player, item, quantity)](https://github.com/Daranix/Shandy-Life/wiki/Functions#gmutilityshopbuyplayer-item-quantity)
+- [gm.rpsys.LoadShops()](https://github.com/Daranix/Shandy-Life/wiki/Functions#gmutilityloadshops)
+- [gm.rpsys.Item.findByName(target, name)](https://github.com/Daranix/Shandy-Life/wiki/Functions#gmutilityitemfindbynametarget-name)
+- [gm.rpsys.Item.give(player)](https://github.com/Daranix/Shandy-Life/wiki/Functions#gmutilityitemgiveplayer)
+- [gm.rpsys.Item.remove(player)](https://github.com/Daranix/Shandy-Life/wiki/Functions#gmutilityitemremoveplayer)
