@@ -64,6 +64,10 @@
 
 ## List of functions/callbacks/variables and other information order by version
 
+#### 0.6
+
+- [gm.rpsys.Shop.sell(player, item, quantity)]()
+
 #### 0.5
 
 - [gm.rpsys.Group.create(player)](https://github.com/Daranix/Shandy-Life/wiki/Functions#gmutilitygroupcreate)
